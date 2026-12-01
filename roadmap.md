@@ -2,9 +2,6 @@
 
 - [x] Padronizar somente a tipografia de todo o site com Fraunces/Figtree, preservando conteúdo, fotos e espaçamentos.
 
-- [x] Refazer somente Banho e Tosa com fundo off-white, lista numerada com filetes, botão WhatsApp da hero, foto com bloco turquesa e faixa inferior simples.
-- [ ] Trocar a foto principal de Banho e Tosa pela do tosador com o shih tzu (aguardando a foto real).
-
 - [x] Reformular somente Serviços com fotos limpas, textos separados, numeração, novo cabeçalho e grade editorial no celular e no computador.
 
 - [x] Ajustar somente a hero: filetes no bloco “10+”, ritmo de espaçamentos, quebras do título e bloco turquesa completo atrás da foto.
