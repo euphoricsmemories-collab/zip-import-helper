@@ -1,85 +1,85 @@
-import { MessageCircle, Sparkles } from "lucide-react";
-const bathTosaAsset = "/images/services/banho-e-tosa-final.png";
-const bathTosaBackgroundAsset = "/images/backgrounds/banho-e-tosa-background.png";
+import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/petclinic/Reveal";
 import { whatsappUrl } from "@/lib/petclinic";
 
-const bathTosa = bathTosaAsset;
-const bathTosaBackground = bathTosaBackgroundAsset;
+const bathTosaPhoto = "/images/services/banho-e-tosa-final.png";
+const goldenPhoto = "/images/services/banho-e-tosa-card.jpg";
+
+const SCHEDULE_URL = whatsappUrl("Olá! Gostaria de agendar um banho e tosa para o meu pet na PetClin.");
+const INFO_URL = whatsappUrl("Olá, vim pelo site e gostaria de saber mais sobre Banho e Tosa.");
 
 const HIGHLIGHTS = [
-  "Banho com produtos adequados para cada pelagem",
-  "Tosa higiênica e estética, do jeitinho que o seu pet merece",
-  "Ambiente tranquilo, com paciência e carinho",
+  "Banho com produtos para cada pelagem",
+  "Tosa higiênica e estética",
+  "Hidratação e escovação",
+  "Unhas e limpeza de ouvidos",
 ];
 
 export function BathTosa() {
   return (
-    <section id="banho-e-tosa" className="relative isolate scroll-mt-24 overflow-hidden py-20 sm:py-28">
-      <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <img
-          src={bathTosaBackground}
-          alt=""
-          loading="lazy"
-          className="size-full object-cover object-[58%_48%] sm:object-[62%_50%]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/35" />
-      </div>
+    <section id="banho-e-tosa" className="bath-section relative isolate scroll-mt-24 overflow-hidden py-16 sm:py-24">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+          <div>
+            <Reveal>
+              <h2 className="bath-title font-display">
+                Banho e tosa com <span className="bath-accent">carinho</span>, em Penedo.
+              </h2>
+              <p className="bath-copy mt-4 max-w-lg">
+                Seu pet limpinho, cheiroso e <span className="bath-accent">bem cuidado</span>, com quem conhece ele pelo nome.
+              </p>
+            </Reveal>
 
-      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
-        <Reveal>
-          <p className="clinic-micro flex items-center gap-3 text-primary uppercase">
-            <span aria-hidden="true" className="h-px w-8 bg-accent" />
-            Banho e Tosa
-          </p>
-          <h2 className="mt-4">
-            Seu pet bonito, confortável e bem cuidado.
-          </h2>
-          <p className="clinic-copy mt-5">
-            O banho e a tosa vão além da estética: é um momento de cuidado que também contribui
-            para a saúde e o conforto do seu pet no dia a dia.
-          </p>
+            <Reveal delay={80}>
+              <ul className="bath-list mt-7 max-w-lg">
+                {HIGHLIGHTS.map((item, index) => (
+                  <li key={item} className="bath-item" style={{ ["--i" as string]: index }}>
+                    <span className="bath-number font-serif">{String(index + 1).padStart(2, "0")}</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
 
-          <ul className="mt-8 space-y-4">
-            {HIGHLIGHTS.map((item) => (
-              <li key={item} className="flex items-start gap-3">
-                <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-soft text-primary">
-                  <Sparkles className="size-3.5" aria-hidden="true" />
-                </span>
-                <span className="clinic-copy">{item}</span>
-              </li>
-            ))}
-          </ul>
+            <Button asChild variant="heroWhatsapp" className="mt-8 h-12 w-full rounded-[8px] px-6 text-base font-semibold sm:w-auto">
+              <a href={SCHEDULE_URL} target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className="size-5">
+                  <path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5ZM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4A10 10 0 1 1 12 22Zm5.5-7.5c-.3-.2-1.8-.9-2-.9-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.4.3-.4.9-1.5.1-.2 0-.4 0-.6l-.9-2.2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.2.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2.1 3.3 5.1 4.6 1.9.8 2.6.9 3.5.8.5-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4Z" />
+                </svg>
+                Agendar banho e tosa pelo WhatsApp
+              </a>
+            </Button>
+          </div>
 
-          <a
-            href={whatsappUrl(
-              "Olá! Gostaria de agendar um banho e tosa para o meu pet na PetClin.",
-            )}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-9 inline-flex items-center gap-2.5 rounded-full bg-primary px-8 py-4 text-base font-semibold text-primary-foreground shadow-lg shadow-primary/30 transition-all hover:-translate-y-0.5 hover:bg-primary/90"
-          >
-            <MessageCircle className="size-5" aria-hidden="true" />
-            Agendar banho e tosa
-          </a>
-        </Reveal>
-
-        <Reveal delay={140} className="relative">
-          <div
-            aria-hidden="true"
-            className="absolute -right-8 -bottom-8 -z-10 size-44 rounded-[2.5rem] bg-teal-soft"
-          />
-          <div className="overflow-hidden rounded-[2.5rem] shadow-2xl shadow-navy/10 transition-transform duration-500 hover:rotate-0">
+          <Reveal delay={160} className="relative mx-auto w-full max-w-[30rem] pr-3 pb-3">
+            <div aria-hidden="true" className="bath-photo-block pointer-events-none absolute inset-0 top-3 left-3 rounded-[16px]" />
             <img
-              src={bathTosa}
-              alt="Arte promocional da PetClin: cão de pelagem marrom com toalha de patinhas segurando uma escova de banho na boca, com o texto Hoje é dia de Banho & Tosa e a etiqueta Tosa com carinho"
+              src={bathTosaPhoto}
+              alt="Arte promocional da PetClin: cão de pelagem marrom com toalha de patinhas segurando uma escova de banho na boca, com o texto Hoje é dia de Banho & Tosa"
               width={1122}
               height={1402}
               loading="lazy"
-              className="aspect-[4/5] w-full rotate-1 object-cover"
+              className="relative aspect-[4/5] w-full rounded-[16px] object-cover"
             />
+          </Reveal>
+        </div>
+
+        <div className="bath-banner mt-14 grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] items-center gap-4 p-3 sm:mt-20 sm:gap-8 sm:p-4">
+          <img
+            src={goldenPhoto}
+            alt="Golden retriever de olhos fechados tomando banho de chuveiro"
+            width={736}
+            height={981}
+            loading="lazy"
+            className="aspect-[4/3] w-full rounded-[12px] object-cover object-[50%_35%]"
+          />
+          <div className="min-w-0 text-center">
+            <p className="bath-lettering font-display">Banho &amp; Tosa</p>
+            <a href={INFO_URL} target="_blank" rel="noopener noreferrer" className="bath-more mt-3 inline-flex items-center gap-1.5 font-semibold">
+              Saiba mais <span aria-hidden="true" className="bath-arrow">→</span>
+            </a>
           </div>
-        </Reveal>
+        </div>
       </div>
     </section>
   );
