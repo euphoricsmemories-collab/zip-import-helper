@@ -90,8 +90,9 @@ function ServiceCard({ service, number, featured = false }: ServiceCardProps) {
         </span>
         <h3
           className={cn(
-            "mt-1 leading-[1.2]",
+            "mt-1",
             featured ? "text-2xl" : "text-[19px] lg:text-2xl",
+            "leading-[1.2]",
           )}
         >
           {service.name}
