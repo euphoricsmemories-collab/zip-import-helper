@@ -23,24 +23,20 @@ export function BathTosa() {
           loading="lazy"
           className="size-full object-cover object-center sm:object-[50%_14%]"
         />
-        {/* Pale aqua wash: keeps the copy readable over the photo. */}
-        <div className="absolute inset-0 bg-gradient-to-b from-teal-soft via-teal-soft/85 to-teal-soft/60 sm:hidden" />
-        <div className="absolute inset-0 hidden bg-gradient-to-r from-teal-soft from-25% via-teal-soft/75 via-55% to-teal-soft/10 sm:block" />
-        {/* Dissolves the photo into the sections above and below. */}
-        <div className="absolute inset-x-0 top-0 h-[9%] bg-gradient-to-b from-teal-soft/85 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 h-[16%] bg-gradient-to-t from-teal-soft to-transparent" />
+        {/* Deep navy overlay, as in the reference Banho e tosa section. */}
+        <div className="absolute inset-0 bg-[#0d2440]/75" />
       </div>
 
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
         <Reveal>
-          <p className="clinic-micro flex items-center gap-3 text-primary uppercase">
-            <span aria-hidden="true" className="h-px w-8 bg-accent" />
+          <p className="clinic-micro flex items-center gap-3 text-[#8fe3d6] uppercase">
+            <span aria-hidden="true" className="h-px w-8 bg-[#8fe3d6]" />
             Banho e Tosa
           </p>
-          <h2 className="mt-4">
-            Seu pet bonito, confortável e bem cuidado.
+          <h2 className="mt-4 font-display font-semibold leading-[1.1] tracking-normal text-white">
+            Seu pet bonito, confortável e <span className="text-[#8fe3d6]">bem cuidado</span>.
           </h2>
-          <p className="clinic-copy mt-5">
+          <p className="clinic-copy mt-5 text-white/85">
             O banho e a tosa vão além da estética: é um momento de cuidado que também contribui
             para a saúde e o conforto do seu pet no dia a dia.
           </p>
@@ -48,10 +44,10 @@ export function BathTosa() {
           <ul className="mt-8 space-y-4">
             {HIGHLIGHTS.map((item) => (
               <li key={item} className="flex items-start gap-3">
-                <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-soft text-primary">
+                <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-white/12 text-[#8fe3d6]">
                   <Sparkles className="size-3.5" aria-hidden="true" />
                 </span>
-                <span className="clinic-copy">{item}</span>
+                <span className="clinic-copy text-white/85">{item}</span>
               </li>
             ))}
           </ul>
@@ -81,7 +77,7 @@ export function BathTosa() {
               width={1122}
               height={1402}
               loading="lazy"
-              className="aspect-[4/5] w-full rotate-1 object-cover"
+              className="aspect-[4/5] w-full rotate-1 shadow-xl shadow-black/25 object-cover"
             />
           </div>
         </Reveal>
