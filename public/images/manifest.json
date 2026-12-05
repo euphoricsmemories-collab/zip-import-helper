@@ -1,14 +1,14 @@
 [
   {
-    "source": "src/assets/banho-e-tosa-background.png.asset.json",
-    "path": "/images/backgrounds/banho-e-tosa-background.png",
-    "bytes": 2689889,
-    "sha256": "5028eaba11165be4c7535c092095522b63c807333409e3d17f7a310ef03fbba1",
+    "source": null,
+    "path": "/images/backgrounds/banho-e-tosa-background.jpg",
+    "bytes": 434774,
+    "sha256": "7e217dc40ac47655d563903de5000a23e0db1676a2d1e643e2264fefe462f08a",
     "dimensions": [
-      941,
-      1672
+      1086,
+      1448
     ],
-    "format": "PNG",
+    "format": "JPEG",
     "usedBy": [
       "src/components/petclinic/BathTosa.tsx"
     ],

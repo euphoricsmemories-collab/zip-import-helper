@@ -1,6 +1,6 @@
 import { MessageCircle, Sparkles } from "lucide-react";
 const bathTosaAsset = "/images/services/banho-e-tosa-final.png";
-const bathTosaBackgroundAsset = "/images/backgrounds/banho-e-tosa-background.png";
+const bathTosaBackgroundAsset = "/images/backgrounds/banho-e-tosa-background.jpg";
 import { Reveal } from "@/components/petclinic/Reveal";
 import { whatsappUrl } from "@/lib/petclinic";
 
@@ -21,9 +21,14 @@ export function BathTosa() {
           src={bathTosaBackground}
           alt=""
           loading="lazy"
-          className="size-full object-cover object-[58%_48%] sm:object-[62%_50%]"
+          className="size-full object-cover object-center sm:object-[50%_14%]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/35" />
+        {/* Pale aqua wash: keeps the copy readable over the photo. */}
+        <div className="absolute inset-0 bg-gradient-to-b from-teal-soft via-teal-soft/85 to-teal-soft/60 sm:hidden" />
+        <div className="absolute inset-0 hidden bg-gradient-to-r from-teal-soft from-25% via-teal-soft/75 via-55% to-teal-soft/10 sm:block" />
+        {/* Dissolves the photo into the sections above and below. */}
+        <div className="absolute inset-x-0 top-0 h-[9%] bg-gradient-to-b from-teal-soft/85 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-[16%] bg-gradient-to-t from-teal-soft to-transparent" />
       </div>
 
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
