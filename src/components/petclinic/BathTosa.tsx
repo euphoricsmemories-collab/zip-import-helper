@@ -47,7 +47,7 @@ export function BathTosa() {
                 <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-white/12 text-[#8fe3d6]">
                   <Sparkles className="size-3.5" aria-hidden="true" />
                 </span>
-                <span className="clinic-copy text-white/85">{item}</span>
+                <span className="text-white/85">{item}</span>
               </li>
             ))}
           </ul>

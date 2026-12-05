@@ -67,7 +67,7 @@ export function Diagnostics() {
                 <h3 className="mt-4">
                   {service.title}
                 </h3>
-                <p className="clinic-copy mt-2">
+                <p className="mt-2">
                   {service.description}
                 </p>
                 <a

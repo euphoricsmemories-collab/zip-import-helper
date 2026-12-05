@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-screen overflow-x-clip bg-background">
+    <div className="home-typography min-h-screen overflow-x-clip bg-background">
       <Header />
       <main>
         <Hero />

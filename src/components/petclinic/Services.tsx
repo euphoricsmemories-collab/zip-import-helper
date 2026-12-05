@@ -88,20 +88,8 @@ function ServiceCard({ service, number, featured = false }: ServiceCardProps) {
         <span className="block font-serif text-sm tracking-normal text-type-accent">
           {String(number).padStart(2, "0")}
         </span>
-        <h3
-          className={cn(
-            "mt-1",
-            featured ? "text-2xl" : "text-[19px] lg:text-2xl",
-            "leading-[1.2]",
-          )}
-        >
-          {service.name}
-        </h3>
-        <p
-          className="clinic-copy mt-1.5"
-        >
-          {service.description}
-        </p>
+        <h3 className="mt-1">{service.name}</h3>
+        <p className="mt-1.5">{service.description}</p>
         <a
           href={serviceWhatsappUrl(service.name)}
           target="_blank"

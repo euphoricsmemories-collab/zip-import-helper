@@ -102,8 +102,8 @@ export function PatientsGallery() {
                 className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/20 to-transparent"
               />
               <figcaption className="absolute inset-x-0 bottom-0 p-5 text-left text-primary-foreground sm:p-6">
-                <p className="font-serif text-2xl leading-[1.2] font-semibold text-primary-foreground sm:text-[26px]">{p.name}</p>
-                <p className="mt-1.5 text-sm leading-[1.55] text-primary-foreground opacity-90">{p.text}</p>
+                <h3 className="text-primary-foreground">{p.name}</h3>
+                <p className="mt-1.5 text-primary-foreground opacity-90">{p.text}</p>
               </figcaption>
             </figure>
           ))}

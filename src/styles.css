@@ -14,6 +14,8 @@
   --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-title: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-text: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --color-type-ink: var(--type-ink);
   --color-type-copy: var(--type-copy);
   --color-type-accent: var(--type-accent);
@@ -500,6 +502,38 @@
 
   ::selection {
     background-color: color-mix(in oklab, var(--color-primary) 25%, transparent);
+  }
+}
+
+/*
+ * Padrão tipográfico dos itens menores. Títulos de cards (h3) e as descrições
+ * que vêm logo depois herdam automaticamente — nenhum card novo precisa de
+ * classes soltas de tamanho, família ou peso.
+ */
+.home-typography section[id] h3 {
+  font-family: var(--font-title);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.home-typography section[id] h3 + p,
+.home-typography section[id] li > span:last-child {
+  font-family: var(--font-text);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+@media (min-width: 1024px) {
+  .home-typography section[id] h3 {
+    font-size: 26px;
+  }
+
+  .home-typography section[id] h3 + p,
+  .home-typography section[id] li > span:last-child {
+    font-size: 16px;
   }
 }
 

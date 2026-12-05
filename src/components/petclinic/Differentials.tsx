@@ -77,7 +77,7 @@ export function Differentials() {
                 <h3>
                   {pillar.title}
                 </h3>
-                <p className="clinic-copy mt-2.5">
+                <p className="mt-2.5">
                   {pillar.description}
                 </p>
                 </div>
