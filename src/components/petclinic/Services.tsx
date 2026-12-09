@@ -1,5 +1,4 @@
 import { cn } from "@/lib/utils";
-import { serviceWhatsappUrl } from "@/lib/petclinic";
 
 const petshop = "/images/products/petshop.jpg";
 const banhoTosa = "/images/services/banho-e-tosa-card.jpg";
@@ -90,14 +89,6 @@ function ServiceCard({ service, number, featured = false }: ServiceCardProps) {
         </span>
         <h3 className="mt-1">{service.name}</h3>
         <p className="mt-1.5">{service.description}</p>
-        <a
-          href={serviceWhatsappUrl(service.name)}
-          target="_blank"
-          rel="noreferrer"
-          className="mt-3 block text-base font-medium text-type-accent no-underline underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-services-accent"
-        >
-          Agendar pelo <span className="whitespace-nowrap">WhatsApp →</span>
-        </a>
       </div>
     </article>
   );
