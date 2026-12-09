@@ -18,3 +18,4 @@
 - Keep gallery background continuations in pointer-transparent CSS pseudo-elements with the approved mobile curved alpha masks; use proportional desktop cropping and mobile-depth continuations instead of side masks, preserve mobile rules, and clip horizontal carousel movement on its own wrapper.
 - Keep hero contact links and hours derived from shared clinic constants and its visual tokens scoped to the hero; this avoids divergent contact details and changes to other sections.
 - Define typography roles and responsive defaults in global CSS with semantic text tokens and shared utilities; remove conflicting section overrides so new headings and controls inherit the same system without changing layout.
+- Card h3 and description typography lives in the global .home-typography section[id] selectors in styles.css; components must not add size/family/weight classes to them so new cards inherit it.
